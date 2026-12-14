@@ -1,10 +1,12 @@
-# BreadCrumber
+# Breadcrumbs
 
 App per macOS che registra le call di Google Meet, le trascrive e scrive il recap.
 
-**[Scarica l'ultima versione](https://github.com/abiagioDev/breadcrumber/releases/latest)**: apri il DMG e trascina BreadCrumber in Applicazioni. Gli aggiornamenti arrivano da soli.
+**[Scarica l'ultima versione](https://github.com/abiagioDev/breadcrumber/releases/latest)**: apri il DMG e trascina Breadcrumbs in Applicazioni. Gli aggiornamenti arrivano da soli.
 
 Richiede macOS 26 o successivo e un Mac con chip Apple.
+
+Fino alla versione 1.0.0 l'app si chiamava BreadCrumber: con l'aggiornamento cambia nome da sola e tiene tutte le tue call.
 
 ---
 
